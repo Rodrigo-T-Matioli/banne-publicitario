@@ -1,0 +1,99 @@
+@-ms-keyframes logo3 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+34% {
+opacity:0;
+transform:scale(2);
+}
+35% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}
+ @-webkit-keyframes logo3 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+34% {
+opacity:0;
+transform:scale(2);
+}
+35% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @-moz-keyframes logo3 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+34% {
+opacity:0;
+transform:scale(2);
+}
+35% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @-o-keyframes logo3 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+34% {
+opacity:0;
+transform:scale(2);
+}
+35% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @keyframes logo3 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+34% {
+opacity:0;
+transform:scale(2);
+}
+35% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+/* Adicionar Animação ao Seletor */  
+  
+.logo3 {  
+    -webkit-animation-name: logo3;  
+    -moz-animation-name: logo3;  
+    -ms-animation-name: logo3;  
+    -o-animation-name: logo3;  
+    animation-name: logo3;  
+}  

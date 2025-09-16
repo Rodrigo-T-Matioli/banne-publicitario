@@ -1,0 +1,79 @@
+@-ms-keyframes img1 {  
+0% {
+left:-300px;
+bottom:-300px;
+}
+4% {
+left:0px;
+bottom:0px;
+}
+100% {
+left:0px;
+bottom:0px;
+}
+}
+ @-webkit-keyframes img1 {  
+0% {
+left:-300px;
+bottom:-300px;
+}
+4% {
+left:0px;
+bottom:0px;
+}
+100% {
+left:0px;
+bottom:0px;
+}
+}  
+ @-moz-keyframes img1 {  
+0% {
+left:-300px;
+bottom:-300px;
+}
+4% {
+left:0px;
+bottom:0px;
+}
+100% {
+left:0px;
+bottom:0px;
+}
+}  
+ @-o-keyframes img1 {  
+0% {
+left:-300px;
+bottom:-300px;
+}
+4% {
+left:0px;
+bottom:0px;
+}
+100% {
+left:0px;
+bottom:0px;
+}
+}  
+ @keyframes img1 {  
+0% {
+left:-300px;
+bottom:-300px;
+}
+4% {
+left:0px;
+bottom:0px;
+}
+100% {
+left:0px;
+bottom:0px;
+}
+}  
+/* Adicionar Animação ao Seletor */  
+  
+.img1 {  
+    -webkit-animation-name: img1;  
+    -moz-animation-name: img1;  
+    -ms-animation-name: img1;  
+    -o-animation-name: img1;  
+    animation-name: img1;  
+}  

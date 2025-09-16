@@ -1,0 +1,79 @@
+@-ms-keyframes bg2 {  
+0% {
+opacity:0;
+}
+15% {
+opacity:0;
+}
+16% {
+opacity:1;
+}
+100% {
+opacity:1;
+}
+}
+ @-webkit-keyframes bg2 {  
+0% {
+opacity:0;
+}
+15% {
+opacity:0;
+}
+16% {
+opacity:1;
+}
+100% {
+opacity:1;
+}
+}  
+ @-moz-keyframes bg2 {  
+0% {
+opacity:0;
+}
+15% {
+opacity:0;
+}
+16% {
+opacity:1;
+}
+100% {
+opacity:1;
+}
+}  
+ @-o-keyframes bg2 {  
+0% {
+opacity:0;
+}
+15% {
+opacity:0;
+}
+16% {
+opacity:1;
+}
+100% {
+opacity:1;
+}
+}  
+ @keyframes bg2 {  
+0% {
+opacity:0;
+}
+15% {
+opacity:0;
+}
+16% {
+opacity:1;
+}
+100% {
+opacity:1;
+}
+}  
+/* Adicionar Animação ao Seletor */  
+  
+.bg2 {  
+    -webkit-animation-name: bg2;  
+    -moz-animation-name: bg2;  
+    -ms-animation-name: bg2;  
+    -o-animation-name: bg2;  
+    animation-name: bg2;  
+}  

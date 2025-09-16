@@ -1,0 +1,99 @@
+@-ms-keyframes txt2 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+17% {
+opacity:0;
+transform:scale(2);
+}
+18% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}
+ @-webkit-keyframes txt2 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+17% {
+opacity:0;
+transform:scale(2);
+}
+18% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @-moz-keyframes txt2 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+17% {
+opacity:0;
+transform:scale(2);
+}
+18% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @-o-keyframes txt2 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+17% {
+opacity:0;
+transform:scale(2);
+}
+18% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+ @keyframes txt2 {  
+0% {
+opacity:0;
+transform:scale(2);
+}
+17% {
+opacity:0;
+transform:scale(2);
+}
+18% {
+opacity:1;
+transform:scale(1);
+}
+100% {
+opacity:1;
+transform:scale(1);
+}
+}  
+/* Adicionar Animação ao Seletor */  
+  
+.txt2 {  
+    -webkit-animation-name: txt2;  
+    -moz-animation-name: txt2;  
+    -ms-animation-name: txt2;  
+    -o-animation-name: txt2;  
+    animation-name: txt2;  
+}  

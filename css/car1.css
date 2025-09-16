@@ -1,0 +1,99 @@
+@-ms-keyframes car1 {  
+0% {
+bottom:0px;
+right:-300px;
+}
+3% {
+bottom:0px;
+right:-300px;
+}
+6% {
+bottom:0px;
+right:0px;
+}
+100% {
+bottom:0px;
+right:0px;
+}
+}
+ @-webkit-keyframes car1 {  
+0% {
+bottom:0px;
+right:-300px;
+}
+3% {
+bottom:0px;
+right:-300px;
+}
+6% {
+bottom:0px;
+right:0px;
+}
+100% {
+bottom:0px;
+right:0px;
+}
+}  
+ @-moz-keyframes car1 {  
+0% {
+bottom:0px;
+right:-300px;
+}
+3% {
+bottom:0px;
+right:-300px;
+}
+6% {
+bottom:0px;
+right:0px;
+}
+100% {
+bottom:0px;
+right:0px;
+}
+}  
+ @-o-keyframes car1 {  
+0% {
+bottom:0px;
+right:-300px;
+}
+3% {
+bottom:0px;
+right:-300px;
+}
+6% {
+bottom:0px;
+right:0px;
+}
+100% {
+bottom:0px;
+right:0px;
+}
+}  
+ @keyframes car1 {  
+0% {
+bottom:0px;
+right:-300px;
+}
+3% {
+bottom:0px;
+right:-300px;
+}
+6% {
+bottom:0px;
+right:0px;
+}
+100% {
+bottom:0px;
+right:0px;
+}
+}  
+/* Adicionar Animação ao Seletor */  
+  
+.car1 {  
+    -webkit-animation-name: car1;  
+    -moz-animation-name: car1;  
+    -ms-animation-name: car1;  
+    -o-animation-name: car1;  
+    animation-name: car1;  
+}  
